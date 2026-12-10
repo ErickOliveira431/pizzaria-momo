@@ -1,3 +1,11 @@
+* {
+ border: 0;
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+}
 :root{
    --color-background: #0E0A09; 
    --color-primary:#E31E24;
@@ -6,4 +14,30 @@
    --color-withe:#fff;
    --button-button: #b7a892;
    --color-forengroud: #F9EDD5;
+   
+   --font-body: "Barlow", sans-serif;
+   --font-headline: "Alfa Slab One", serif;
+   --font-button: "Barlow Condensed", sans-serif;
+
+    --font-size-h1: 55px;
+    --font-size-h2: 45px;
+    --font-size-h3: 40px;
+    --font-size-h4: 35px;    
+    --font-size-h5: 30px; 
+    --font-size-button: 25px;   
+    --font-size-body: 25px;
+    --font-size-capition: 15px;
+   
 }
+
+body {
+   background-color:var(--color-background);
+   color: var(--color-withe);
+   font-family: var(--font-body);
+}
+
+.box {
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
