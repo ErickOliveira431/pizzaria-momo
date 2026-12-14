@@ -1,3 +1,4 @@
+import logo from "../../assets/logo.svg";
 import "./style.css"
 export const Header = () => {
  return(
@@ -5,8 +6,8 @@ export const Header = () => {
         
         
         <div className="logo-pizzaria">
-          <img src="" alt="logo da pizzaria momô"/>
-          <h1>Pizzaria do <span>Momô</span></h1>
+          <img src={logo} alt="logo da pizzaria momô"/>
+          <h1>Pizzaria do <span className="spanHeader">Momô</span></h1>
          </div>  
 
          

@@ -1,0 +1,35 @@
+header {
+    display: flex; /* Ativa o Flexbox para alinhar os elementos filhos em linha */
+    justify-content: space-around; /* Distribui os itens filhos uniformemente, deixando espaço igual ao redor deles */
+    align-items: center; /* Centraliza os itens verticalmente ao longo do eixo cruzado */
+    background-color: var(--color-black); /* Define a cor de fundo usando uma variável CSS global (--color-black) */
+    padding: 20px 0; /* Adiciona espaçamento interno: 20px em cima e embaixo, e 0 nas laterais */
+}
+.spanHeader{
+    color: var( --color-primary);
+}
+.logo-pizzaria h1{
+ font-family:var( --font-headline);
+ font-size: var( --font-size-h3); 
+}
+.logo-pizzaria{
+ display: flex;
+ align-items: center;
+ gap: 20px;
+}
+.menu-header{
+ display: flex;
+ gap:50px;
+   
+
+}
+.menu-header button{
+    background-color: transparent;
+    color: var(--button-button);
+}
+.button-header {
+    border: none;
+    border: 10px solid var(--color-primary);
+    border-radius:100px;
+  
+}
