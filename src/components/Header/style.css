@@ -1,9 +1,10 @@
 header {
-    display: flex; /* Ativa o Flexbox para alinhar os elementos filhos em linha */
-    justify-content: space-around; /* Distribui os itens filhos uniformemente, deixando espaço igual ao redor deles */
-    align-items: center; /* Centraliza os itens verticalmente ao longo do eixo cruzado */
-    background-color: var(--color-black); /* Define a cor de fundo usando uma variável CSS global (--color-black) */
-    padding: 20px 0; /* Adiciona espaçamento interno: 20px em cima e embaixo, e 0 nas laterais */
+    display: flex; 
+    justify-content: space-around;
+    align-items: center; 
+    background-color: var(--color-black);
+    padding: 20px 0; 
+    border-bottom: 1px solid var(--button-button);
 }
 .spanHeader{
     color: var( --color-primary);
@@ -21,15 +22,17 @@ header {
  display: flex;
  gap:50px;
    
-
+ 
 }
 .menu-header button{
     background-color: transparent;
     color: var(--button-button);
 }
 .button-header {
-    border: none;
-    border: 10px solid var(--color-primary);
+    padding: 10px 26px;
+    background-color: var(--color-primary);
     border-radius:100px;
-  
+    color:var(--color-forengroud);
+    font-family: var(--font-button);
+    font-size: var( --font-size-button);
 }
